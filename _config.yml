@@ -1,0 +1,25 @@
+title: Distributed Systems Weekly
+description: Deep dives into backend architecture, distributed systems, and infrastructure engineering.
+author: DSW Engineering Team
+url: "https://mira2026.github.io"
+baseurl: ""
+
+# Build settings
+theme: minima
+markdown: kramdown
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Social links (optional)
+twitter_username: 
+github_username: Mira2026
+
+# Post settings
+permalink: /posts/:title/
+show_excerpts: true
+
+# Analytics (optional)
+# google_analytics: UA-XXXXXXXX-X
