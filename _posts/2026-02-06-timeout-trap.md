@@ -328,6 +328,6 @@ For comprehensive architectural patterns on building resilient distributed platf
 
 **Document Information**
 
-- Author: DSW Engineering Team
+- Author: Powersoft Engineering Team
 - Published: February 2026
 - Category: Backend Architecture / Reliability Engineering
